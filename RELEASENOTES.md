@@ -1,6 +1,9 @@
 ### 0.3.3
 
-Various small improvements
+
+
+
+* only generate Objective-C dependency includes when reflecting
 
 ### 0.3.2
 
