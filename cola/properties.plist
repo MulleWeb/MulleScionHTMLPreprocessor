@@ -8,6 +8,7 @@
       name="MulleScionHTMLPreprocessor";
       user="MulleWeb";
       repo="MulleScionHTMLPreprocessor";
+      version="0.3.4";
       homepage="https://github.com/MulleWeb/MulleScionHTMLPreprocessor";
       license="BSD-3-Clause";
    };

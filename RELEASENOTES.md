@@ -1,3 +1,13 @@
+### 0.3.4
+
+
+
+
+
+
+
+* only generate Objective-C dependency includes when reflecting
+
 ### 0.3.3
 
 
